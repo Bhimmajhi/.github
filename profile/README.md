@@ -53,7 +53,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [Project One](https://github.com/Bhimmajhi/Bhimmajhi.guthub.io) | Short description of what it does | Python |
+| [Project One](https://github.com/Bhimmajhi/Bhimmajhi.github.io.git) | Short description of what it does | Python |
 | [Project Two](https://github.com/Bhimmajhi/REPO-NAME-2) | Short description of what it does | React, Node.js |
 | [Project Three](https://github.com/Bhimmajhi/REPO-NAME-3) | Short description of what it does | JavaScript |
 
